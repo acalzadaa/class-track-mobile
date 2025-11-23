@@ -1,50 +1,53 @@
-# Welcome to your Expo app 👋
+# Class Track Mobile
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## Description
 
-## Get started
+This is the mobile app for the ClassTrack system
 
-1. Install dependencies
+## Tech Stack
+- Node.js https://nodejs.org/es/download
+- React Native + Expo Framework https://docs.expo.dev/
+- Typescript
+- Drizzle + Drizzlekit + Sqlite (local-first approach)
+- OpenApi codegen (to generate fetch clients)
+- Java 17 for Android build (don't use 20+ java versions, the build will fail)
 
-   ```bash
-   npm install
-   ```
+## SDKMAN
 
-2. Start the app
+- to standarinze the java version needed by expo 54, I use sdkman
+- install sdkman: **https://sdkman.io/install/**
+- type:
 
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
 
 ```bash
-npm run reset-project
+sdk env
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+- this will set the version needed to the one specified in .sdkmanrc
 
-## Learn more
 
-To learn more about developing your project with Expo, look at the following resources:
+```code
+# Enable auto-env through the sdkman_auto_env config
+# Add key=value pairs of SDKs to use below
+java=17.0.17-tem
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+- if it doesn't exist type:
 
-## Join the community
+```bash
+sdk env install
+```
 
-Join our community of developers creating universal apps.
+## Start
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+first you need to install the dependencies, I use pnpm, so type:
+
+```bash
+pnpm install
+```
+
+and then to start the project type:
+
+```bash
+pnpm run expo run:android
+```
