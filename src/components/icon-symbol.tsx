@@ -1,7 +1,7 @@
 // Fallback for using MaterialIcons on Android and web.
 
 import MaterialIcons from '@expo/vector-icons/MaterialIcons';
-import { SymbolWeight, SymbolViewProps } from 'expo-symbols';
+import { SymbolViewProps, SymbolWeight } from 'expo-symbols';
 import { ComponentProps } from 'react';
 import { OpaqueColorValue, type StyleProp, type TextStyle } from 'react-native';
 
@@ -14,31 +14,32 @@ type IconSymbolName = keyof typeof MAPPING;
  * - see SF Symbols in the [SF Symbols](https://developer.apple.com/sf-symbols/) app.
  */
 const MAPPING = {
-  'house.fill': 'home',
-  'paperplane.fill': 'send',
-  'chevron.left.forwardslash.chevron.right': 'code',
-  'chevron.right': 'chevron-right',
-  'magnifyingglass': 'search',
-  'heart.fill': 'favorite',//like
-  'bell.fill': 'notifications',//notifications
-  'map.fill': 'map',
-  'cart.circle.fill': 'shopping-cart',
-  'trash': 'delete',
+  "house.fill": "home",
+  "paperplane.fill": "send",
+  "chevron.left.forwardslash.chevron.right": "code",
+  "chevron.right": "chevron-right",
+  magnifyingglass: "search",
+  "heart.fill": "favorite", //like
+  "bell.fill": "notifications", //notifications
+  "map.fill": "map",
+  "cart.circle.fill": "shopping-cart",
+  trash: "delete",
   //password visibility
-  'eye': 'visibility',
-  'eye.slash': 'visibility-off',
-  'envelope': 'email',
-  'lock.fill': 'lock',
-  'phone': 'phone',
-  'map.circle': 'map',
-  'calendar': 'calendar-today',
-  'clock.fill': 'access-time',
+  eye: "visibility",
+  "eye.slash": "visibility-off",
+  envelope: "email",
+  "lock.fill": "lock",
+  phone: "phone",
+  "map.circle": "map",
+  calendar: "calendar-today",
+  "clock.fill": "access-time",
   //ratings
-  'star.fill': 'star',
-  'star.lefthalf.fill': 'star-half',
+  "star.fill": "star",
+  "star.lefthalf.fill": "star-half",
   //dark mode
-  'sun.max.fill': 'wb-sunny',
-  'moon.fill': 'nights-stay'
+  "sun.max.fill": "wb-sunny",
+  "moon.fill": "nights-stay",
+  "list.bullet.clipboard.fill" : "list",
 } as IconMapping;
 
 /**
