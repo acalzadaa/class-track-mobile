@@ -1,3 +1,6 @@
+import AssignmentStatusValue from '../types/assignment.type';
+
+
 export const ASSIGNMENTS = [
   {
     id: "1",
@@ -5,7 +8,7 @@ export const ASSIGNMENTS = [
     startTime: "12:30",
     endTime: "14:00",
     date: "2025-11-21T17:58:00",
-    status: "SCHEDULED",
+    status: AssignmentStatusValue.FINISHED,
   },
   {
     id: "2",
@@ -13,7 +16,7 @@ export const ASSIGNMENTS = [
     startTime: "12:30",
     endTime: "14:00",
     date: "2025-11-21T17:58:00",
-    status: "IN CLASS",
+    status: AssignmentStatusValue.FINISHED,
   },
   {
     id: "3",
@@ -21,7 +24,7 @@ export const ASSIGNMENTS = [
     startTime: "12:30",
     endTime: "14:00",
     date: "2025-11-21T17:58:00",
-    status: "IN CLASS",
+    status: AssignmentStatusValue.FINISHED,
   },
   {
     id: "4",
@@ -29,6 +32,6 @@ export const ASSIGNMENTS = [
     startTime: "12:30",
     endTime: "14:00",
     date: "2025-11-21T17:58:00",
-    status: "IN CLASS",
+    status: AssignmentStatusValue.FINISHED,
   },
 ];
