@@ -2,6 +2,7 @@ import { StyleSheet, Text, View } from "react-native";
 import { useTheme } from "../contexts/ThemeContext";
 import { useThemeStyles } from "../hooks/useThemeStyles";
 import { Assignment } from "../types/assignment.type";
+import { IconSymbol } from "./icon-symbol";
 
 interface UserAssignmentProps {
   assignment: Assignment
@@ -42,6 +43,8 @@ export function UserAssignment(
       },
       assignmentStatus: {
         flex: 1,
+        flexDirection: 'column',
+        alignItems: 'center',
         padding: 5,
         justifyContent: "center",
         color: theme.text,
@@ -61,6 +64,7 @@ export function UserAssignment(
       </View>
 
       <View style={styles.assignmentStatus}>
+        <IconSymbol color={theme.icon} name="calendar.badge.clock" size={24} />
         <Text>{props.assignment.status}</Text>
       </View>
     </View>

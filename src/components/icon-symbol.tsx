@@ -14,24 +14,34 @@ type IconSymbolName = keyof typeof MAPPING;
  * - see SF Symbols in the [SF Symbols](https://developer.apple.com/sf-symbols/) app.
  */
 const MAPPING = {
+
+  // Scheduled
+  "calendar.badge.clock": "event-available",
+  // Active
+  "play.circle.fill": "play-circle-outline",
+  // Ended
+  "stop.circle.fill": "stop-circle",
+  // Processed
+  "checkmark.circle.fill": "check-circle",
+
   "house.fill": "home",
   "paperplane.fill": "send",
   "chevron.left.forwardslash.chevron.right": "code",
   "chevron.right": "chevron-right",
-  magnifyingglass: "search",
+  "magnifyingglass": "search",
   "heart.fill": "favorite", //like
   "bell.fill": "notifications", //notifications
   "map.fill": "map",
   "cart.circle.fill": "shopping-cart",
-  trash: "delete",
+  "trash": "delete",
   //password visibility
-  eye: "visibility",
+  "eye": "visibility",
   "eye.slash": "visibility-off",
-  envelope: "email",
+  "envelope": "email",
   "lock.fill": "lock",
-  phone: "phone",
+  "phone": "phone",
   "map.circle": "map",
-  calendar: "calendar-today",
+  "calendar": "calendar-today",
   "clock.fill": "access-time",
   //ratings
   "star.fill": "star",
@@ -39,7 +49,7 @@ const MAPPING = {
   //dark mode
   "sun.max.fill": "wb-sunny",
   "moon.fill": "nights-stay",
-  "list.bullet.clipboard.fill" : "list",
+  "list.bullet.clipboard.fill": "list",
 } as IconMapping;
 
 /**
