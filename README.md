@@ -1,3 +1,37 @@
+# attendance-local-first-expo
+
+## El caso de negocio
+
+**El problema:** La Universidad Anáhuac quería una forma de controlar la
+asistencia de sus alumnos, pero la conectividad dentro de las instalaciones
+(salones, edificios distintos, zonas con señal débil) no era confiable —
+cualquier solución que dependiera de conexión constante iba a fallar en el
+momento exacto en que se necesita registrar asistencia.
+
+**La restricción real:** La universidad no tenía presupuesto asignado para
+un proyecto de este tipo. Cualquier solución tenía que probarse como
+experimento de bajo costo antes de pedir inversión formal.
+
+**La decisión:** Construí un demo con arquitectura local-first: la app
+(Expo/React Native) escribe primero en una base de datos SQLite local en el
+dispositivo, funcionando completamente sin conexión, y sincroniza después
+con un backend en FastAPI + PostgreSQL cuando hay señal disponible. Esto
+elimina el punto de falla más común en apps de asistencia en campus:
+depender de internet en el momento exacto del registro.
+
+**El resultado:** El proyecto no continuó — la universidad no contaba con
+presupuesto para llevarlo a producción. Pero el experimento validó el patrón
+local-first como solución viable y de bajo costo para instituciones con
+conectividad poco confiable, un patrón que sigo usando como referencia en
+proyectos similares.
+
+**Por qué importa:** No todo proyecto necesita presupuesto grande para
+validar si una arquitectura funciona. A veces el experimento correcto cuesta
+una fracción de lo que costaría construir directo en producción — y el
+aprendizaje se queda contigo aunque el proyecto específico no avance.
+
+---
+
 # Class Track Mobile
 
 ## Description
